@@ -1,0 +1,249 @@
+district_id,state,district,city_tier,population_2011,population_2021,literacy_pct,urban_pct
+1174,Punjab,Lakur,Tier-3,673937,726591,64.7,40.4
+1058,rajasthan,Surpur,Tier-3,578800,622277,83.3,16.4
+1072,Gujarat,Kriganj,Tier-3,1678207,1734588,82.9,43.5
+1020,Uttar Pradesh,Kriabad,Tier-3,722498,841978,64.7,52.2
+1136,Tamil Nadu,Surabad,Tier-3,991962,1106876,87.7,56.8
+1228,West Bengal,Jaigarh,Tier-2,886784,970232,71.9,28.6
+1236,West Bengal,Manur,Tier-3,1602653,1792159,81.5,33.2
+1206,Odisha,Kriwada,Tier-2,1152661,1229183,81.5,36.4
+1240,West Bengal,Surganj,Tier-3,1048822,1137531,81.1,34.5
+1169,Punjab,Jaipally,Tier-2,941386,1028135,55.6,37.8
+1200,Bihar,Surwada,Tier-3,1481511,1524194,65.4,22.5
+1011,U.P.,Vedgarh,Tier-3,1051409,1178948,74.3,46.5
+1096,Maharashtra,Bhakot,Tier-3,2226327,2480733,72.6,32.3
+1040,Madhya Pradesh,Jaikot,Tier-3,906695,981059,75.1,64.7
+1229,West Bengal,Kripur,Tier-2,1410553,1525934,60.7,27.8
+1062,Gujarat,Harwada,Tier-2,1138789,1214051,79.0,24.1
+1130,Tamil Nadu,Jaigarh,Tier-2,1618556,2016625,85.8,27.2
+1035,Madhya Pradesh,Bhaabad,Tier-3,2257454,2311998,69.8,31.5
+1172,Punjab,Kripally,Tier-3,2244389,2338662,79.0,32.2
+1010,Uttar Pradesh,Mangarh,Tier-2,823667,882364,71.9,67.1
+1042,Rajasthan,Lakkot,Tier-2,1926987,2166134,77.1,41.2
+1039,madhya pradesh,Mankot,Tier-3,1977192,2240444,61.2,42.8
+1145,Kerala,Narganj,Tier-2,2334510,2443176,88.1,45.5
+1099,Maharashtra,Ramur,Tier-3,1485236,1540589,72.4,23.5
+1207,Odisha,Ramgarh,Tier-2,919972,1025817,69.7,54.8
+1149,Kerala,Jaigarh,Tier-2,932865,1011663,77.5,14.1
+1068,Gujarat,Ganwada,Tier-2,1116756,1192274,63.7,51.8
+1051,Rajasthan,Devkot,Tier-3,1777709,1928496,76.4,35.2
+1141,Kerala,Jaiabad,Tier-1,5275310,5935473,88.3,57.7
+1079,Gujarat,Harabad,Tier-3,2785657,3188980,70.2,46.8
+1216,Odisha,Ramnagar,Tier-3,1323839,1344958,65.2,14.1
+1080,Gujarat,Surora,Tier-3,761216,822405,78.9,27.2
+1178,Punjab,Shivwada,Tier-3,1235824,1288389,72.1,20.9
+1108,Karnataka,Shivpally,Tier-2,1142744,1283398,78.1,33.9
+1122,Tamil Nadu,Narpur,Tier-2,773333,871713,86.6,50.9
+1173,Punjab,Harabad,Tier-3,2609589,2925661,76.6,41.0
+1147,Kerala,Jaiganj,Tier-2,1831702,1940537,83.6,20.0
+1112,Karnataka,Narnagar,Tier-3,1946907,2098961,80.7,42.1
+1015,Uttar Pradesh,Vednagar,Tier-3,1479144,1691536,66.2,52.3
+1003,Uttar Pradesh,Narabad,Tier-2,835536,918310,79.4,61.8
+1190,Bihar,Narganj,Tier-2,1409515,1444679,80.4,37.2
+1209,Odisha,Surwada,Tier-2,1279262,1350780,66.4,24.7
+1116,Karnataka,Mahpur,Tier-3,2215319,2411988,73.8,43.5
+1115,Karnataka,Harwada,Tier-3,1284614,1387182,67.2,30.1
+1195,Bihar,Mahabad,Tier-3,855772,969514,67.6,21.9
+1061,Gujarat,Vedpur,Tier-1,4355923,4629119,77.9,14.6
+1059,Rajasthan,Manganj,Tier-3,1760362,1948251,62.8,38.4
+1050,Rajasthan,Mahnagar,Tier-2,571959,635107,80.2,35.1
+1070,Gujarat,Satgarh,Tier-2,1388318,1502979,72.2,14.7
+1049,Rajasthan,Bhaora,Tier-2,1310818,1397794,64.7,24.0
+1186,Bihar,Bhaganj,Tier-2,2454318,2622529,72.3,37.8
+1152,Kerala,Satgarh,Tier-3,2836105,3360799,85.5,47.0
+1157,Kerala,Shivpur,Tier-3,1386157,1561983,75.2,50.8
+1043,Rajasthan,Harganj,Tier-2,1422870,1591526,68.7,40.7
+1095,Maharashtra,Vednagar,Tier-3,1126002,1190246,81.6,33.9
+1110,Karnataka,Mangarh,Tier-2,717637,803234,76.4,35.6
+1132,Tamil Nadu,Gannagar,Tier-3,812316,793978,81.2,51.1
+1103,Karnataka,Bhapur,Tier-2,1238257,1313537,77.1,41.6
+1140,Tamil Nadu,Vedora,Tier-3,1146672,1335924,72.5,54.7
+1081,Maharashtra,Narpally,Tier-1,3085604,3415903,75.0,14.1
+1024,Madhya Pradesh,Narabad,Tier-2,1463166,1559374,77.3,39.5
+1181,Bihar,Mahgarh,Tier-1,3993882,4016039,76.6,37.0
+1113,Karnataka,Narora,Tier-3,1013938,0,70.7,12.0
+1006,U.P.,Shivpur,Tier-2,1101944,1243459,73.6,21.8
+1175,Punjab,Manwada,Tier-3,1364217,1415857,70.0,12.0
+1133,Tamil Nadu,Satabad,Tier-3,1988561,1954034,88.9,59.8
+1224,West Bengal,Devwada,Tier-2,879379,990672,79.3,12.0
+1134,Tamil Nadu,Satgarh,Tier-3,951810,1065448,77.6,19.5
+1238,West Bengal,Bhaabad,Tier-3,677735,733288,74.7,36.3
+1007,Uttar Pradesh,Narpur,Tier-2,782211,932999,68.9,36.0
+1165,Punjab,Manpur,Tier-2,3680151,3694782,75.9,22.1
+1193,Bihar,Shivpur,Tier-3,675400,725062,82.0,32.3
+1060,Rajasthan,Surnagar,Tier-3,661928,699546,75.5,46.3
+1161,Punjab,Surnagar,Tier-1,4589882,5191630,79.1,31.6
+1052,Rajasthan,Vedwada,Tier-3,1303115,1513702,76.0,30.1
+1045,Rajasthan,Vedgarh,Tier-2,1212893,1331408,78.5,52.8
+1044,rajasthan,Ramganj,Tier-2,1327904,1420526,59.9,34.4
+1230,west bengal,Jaikot,Tier-2,1086236,1279795,73.5,32.1
+1066,Gujarat,Mankot,Tier-2,874551,981164,78.5,27.3
+1185,Bihar,Satpally,Tier-2,1013548,1158516,81.9,30.2
+1164,Punjab,Lakabad,Tier-2,952506,1059591,81.0,34.0
+1208,Odisha,Bhaora,Tier-2,1190754,1292975,88.1,12.0
+1205,Odisha,Lakabad,Tier-2,1511138,1718221,72.1,33.4
+1211,Odisha,Rampally,Tier-3,1472376,1647967,73.1,47.3
+1138,Tamil Nadu,Harabad,Tier-3,889374,961400,67.3,48.5
+1034,Madhya Pradesh,Narkot,Tier-3,625450,666127,76.4,34.6
+1017,Uttar Pradesh,Shivpally,Tier-3,593231,651897,56.0,55.0
+1018,Uttar Pradesh,Devganj,Tier-3,1253031,1384415,80.0,35.7
+1169,Punjab,Jaipally,Tier-2,941386,1028135,55.6,37.8
+1183,Bihar,Ramnagar,Tier-2,1505101,1668313,80.6,39.7
+1002,uttar pradesh ,Shivur,Tier-2,774279,784150,89.3,36.8
+1068,Gujarat,Ganwada,Tier-2,1116756,1192274,63.7,51.8
+1218,Odisha,Rampur,Tier-3,1867898,2101888,73.4,37.1
+1047,Rajasthan,Surpally,Tier-2,2765440,3057584,59.1,15.2
+1179,Punjab,Satkot,Tier-3,1929768,2212765,63.2,35.2
+1220,Odisha,Satkot,Tier-3,1503442,1669495,78.1,44.3
+1031,Madhya Pradesh,Ganur,Tier-3,1203039,1290669,73.2,39.6
+1105,Karnataka,Devur,Tier-2,1952218,2199697,71.5,55.9
+1019,Uttar Pradesh,Hargarh,Tier-3,1047575,1025336,71.7,67.9
+1142,Kerala,Laknagar,Tier-2,2237010,2525173,78.9,25.3
+1177,Punjab,Ganabad,Tier-3,971836,1092346,83.2,58.4
+1196,Bihar,Vedabad,Tier-3,1117984,1180129,64.6,46.3
+1074,Gujarat,Mahnagar,Tier-3,2686632,2574037,91.3,31.4
+1023,Madhya Pradesh,Ganpally,Tier-2,1630697,1888574,64.2,34.7
+1201,Odisha,Ramwada,Tier-1,5143624,5193229,84.1,19.7
+1131,Tamil Nadu,Harur,Tier-3,533754,613311,73.3,46.3
+1227,West Bengal,Laknagar,Tier-2,831606,904230,79.6,29.4
+1016,Uttar Pradesh,Mahabad,Tier-3,800833,884697,71.8,15.1
+1199,Bihar,Narabad,Tier-3,860955,932196,86.5,51.1
+1212,Odisha,Ganpally,Tier-3,1921708,2029818,72.1,36.4
+1162,Punjab,Jaiur,Tier-2,2032019,2243571,74.9,53.0
+1221,west bengal,Bhakot,Tier-1,4090452,4406443,85.9,39.0
+1037,madhya pradesh,Lakwada,Tier-3,471411,490222,69.5,50.9
+1102,Karnataka,Manabad,Tier-2,1252808,1458199,77.4,29.8
+1232,West Bengal,Ramora,Tier-3,1348000,1470560,83.2,37.6
+1156,Kerala,Manora,Tier-3,1063213,1106723,76.6,45.4
+1188,Bihar,Bhaur,Tier-2,1561727,1609119,64.7,31.4
+1110,Karnataka,Mangarh,Tier-2,717637,803234,76.4,35.6
+1061,Gujarat,Vedpur,Tier-1,4355923,4629119,77.9,14.6
+1127,Tamil Nadu,Mannagar,Tier-2,1605924,1811058,79.9,56.0
+1219,Odisha,Ganganj,Tier-3,1247090,1382788,74.9,25.6
+1041,Rajasthan,Devgarh,Tier-1,5902669,6143626,72.5,60.3
+1166,Punjab,Devpur,Tier-2,655243,718631,76.3,39.1
+1223,West Bengal,Shivgarh,Tier-2,721954,826748,77.4,32.9
+1120,Karnataka,Nargarh,Tier-3,2291715,2531635,76.0,30.7
+1167,Punjab,Ramwada,Tier-2,1124374,1343770,84.9,16.2
+1143,Kerala,Ganur,Tier-2,967508,996987,77.7,12.0
+1082,Maharashtra,Manpally,Tier-2,1142385,1236695,76.2,55.0
+1180,Punjab,Lakpur,Tier-3,1540605,1549401,72.1,47.1
+1121,Tamil Nadu,Ganpally,Tier-1,8710890,8910066,70.5,47.1
+1086,Maharashtra,Satkot,Tier-2,1633318,1845955,72.5,36.7
+1155,Kerala,Satur,Tier-3,1272903,1406532,81.7,25.4
+1029,Madhya Pradesh,Harpur,Tier-2,1035568,1144879,68.3,30.0
+1106,Karnataka,Rampur,Tier-2,1715965,1784057,72.9,51.4
+1097,Maharashtra,Ganur,Tier-3,879803,934234,68.4,34.0
+1013,Uttar Pradesh,Kriwada,Tier-3,749742,836645,68.3,33.1
+1026,Madhya Pradesh,Satpur,Tier-2,931893,1102697,77.0,38.3
+1111,Karnataka,Narpally,Tier-3,1384020,1468653,77.2,31.2
+1025,Madhya Pradesh,Shivora,Tier-2,2046444,2249833,75.3,32.9
+1071,Gujarat,Shivur,Tier-3,1128847,1199102,64.1,31.0
+1163,Punjab,Rampur,Tier-2,1022112,1042734,76.8,16.2
+1005,U.P.,Laknagar,Tier-2,943477,1054942,70.4,33.2
+1203,Odisha,Devpur,Tier-2,2884099,3454805,63.8,49.9
+1123,Tamil Nadu,Devora,Tier-2,1050131,1251048,80.3,60.4
+1012,Uttar Pradesh,Vedkot,Tier-3,760766,785525,81.4,13.6
+1046,Rajasthan,Bhawada,Tier-2,1790807,2109247,77.7,50.6
+1021,M.P.,Harora,Tier-1,5403726,6432404,61.7,28.4
+1114,Karnataka,Mahkot,Tier-3,1016197,1003529,64.1,18.6
+1065,Gujarat,Vedganj,Tier-2,1822974,1911827,178.9,21.8
+1033,Madhya Pradesh,Lakpur,Tier-3,1223181,1352904,72.6,41.6
+1087,Maharashtra,Ganpur,Tier-2,968549,1094603,86.0,34.8
+1048,Rajasthan,Devabad,Tier-2,2726883,3060482,70.3,42.6
+1137,Tamil Nadu,Surora,Tier-3,1413906,1565650,80.4,33.0
+1150,Kerala,Surnagar,Tier-2,3959982,4717048,83.9,12.0
+1027,Madhya Pradesh,Lakkot,Tier-2,2225493,2559872,77.1,33.3
+1154,Kerala,Lakora,Tier-3,661173,770766,82.1,45.1
+1012,Uttar Pradesh,Vedkot,Tier-3,760766,785525,81.4,13.6
+1028,Madhya Pradesh,Ramganj,Tier-2,1051875,1092115,64.2,53.6
+1197,Bihar,Shivabad,Tier-3,1037249,1125031,82.4,18.5
+1064,Gujarat,Manpur,Tier-2,2333919,2727323,76.5,51.1
+1126,Tamil Nadu,Surpally,Tier-2,898012,1048120,76.7,41.4
+1191,Bihar,Kripur,Tier-3,1060202,1189240,80.2,19.2
+1204,Odisha,Vedpur,Tier-2,749477,868712,70.8,31.0
+1014,Uttar Pradesh,Shivkot,Tier-3,988173,1139559,71.2,46.1
+1176,Punjab,Vedpur,Tier-3,1633437,1757357,69.1,26.5
+1069,Gujarat,Devora,Tier-2,2771056,3132466,79.1,52.7
+1092,Maharashtra,Narora,Tier-3,1467448,1477753,64.6,44.9
+1119,Karnataka,Harur,Tier-3,1591994,1843848,81.9,34.3
+1091,Maharashtra,Devgarh,Tier-3,1296833,1465214,79.4,38.4
+1226,West Bengal,Narabad,Tier-2,1260382,1350837,78.0,38.2
+1037,madhya pradesh,Lakwada,Tier-3,471411,490222,69.5,50.9
+1171,Punjab,Shivur,Tier-3,1595336,1742402,85.6,62.2
+1225,West Bengal,Jainagar,Tier-2,1098962,1359756,91.2,53.7
+1100,Maharashtra,Krigarh,Tier-3,3287886,3807405,79.7,44.8
+1148,Kerala,Devganj,Tier-2,1103380,1315876,84.9,52.7
+1194,Bihar,Manpur,Tier-3,988477,1144752,64.3,19.7
+1084,Maharashtra,Kriora,Tier-2,775772,885589,70.1,12.0
+1135,Tamil Nadu,Lakur,Tier-3,746350,842190,77.8,23.3
+1233,West Bengal,Ganwada,Tier-3,1178764,1293062,73.0,12.0
+1187,Bihar,Manpally,Tier-2,1243728,1404170,75.9,53.0
+1139,Tamil Nadu,Shivganj,Tier-3,808350,930935,70.5,27.6
+1025,Madhya Pradesh,Shivora,Tier-2,2046444,2249833,75.3,32.9
+1089,Maharashtra,Satwada,Tier-2,1745456,2134418,67.1,36.8
+1083,Maharashtra,Mangarh,Tier-2,2832426,3005962,75.4,46.9
+1170,Punjab,Mahora,Tier-2,1009325,1223885,67.7,27.5
+1158,Kerala,Harpally,Tier-3,786774,964337,86.4,34.2
+1213,Odisha,Manabad,Tier-3,704991,723017,54.5,41.8
+1056,Rajasthan,Bhapally,Tier-3,1181224,1268403,75.4,22.2
+1067,Gujarat,Mahpur,Tier-2,776860,843397,71.7,73.0
+1182,Bihar,Devnagar,Tier-2,1169616,1353764,77.9,38.2
+1054,Rajasthan,Gankot,Tier-3,1682409,1709714,70.0,44.7
+1098,Maharashtra,Narabad,Tier-3,1591861,1769714,65.8,47.3
+1077,Gujarat,Ramgarh,Tier-3,1830154,1752203,75.0,56.7
+1231,W. Bengal,Vedabad,Tier-3,1270919,1448548,62.3,62.9
+1153,Kerala,Bhapur,Tier-3,1501170,1576668,81.0,51.8
+1094,Maharashtra,Bhaora,Tier-3,728824,807732,75.3,12.8
+1057,rajasthan,Ramnagar,Tier-3,1212247,1317169,72.1,28.7
+1073,Gujarat,Jaiur,Tier-3,1224802,1257098,73.1,56.9
+1063,Gujarat,Mannagar,Tier-2,1467307,1717317,68.4,15.2
+1192,Bihar,Ramabad,Tier-3,401080,441717,70.4,44.5
+1055,Rajasthan,Kriora,Tier-3,491839,0,73.7,41.7
+1239,West Bengal,Narganj,Tier-3,1302385,1479871,82.0,45.7
+1217,Odisha,Bhaabad,Tier-3,1153179,1261371,75.8,54.4
+1088,Maharashtra,Bhagarh,Tier-2,1210723,1303209,75.9,52.9
+1189,Bihar,Narur,Tier-2,871155,941974,62.3,29.6
+1101,Karnataka,Bhakot,Tier-1,4816351,5158783,80.8,52.9
+1234,West Bengal,Lakwada,Tier-3,656095,752179,80.6,54.1
+1001,uttar pradesh ,Jaigarh,Tier-1,5078000,5768860,72.6,24.8
+1215,Odisha,Ganwada,Tier-3,1306659,1427639,73.3,29.7
+1184,Bihar,Kriabad,Tier-2,385544,437276,71.5,28.5
+1085,Maharashtra,Ramkot,Tier-2,1335390,1291288,72.4,37.3
+1190,Bihar,Narganj,Tier-2,1409515,1444679,80.4,37.2
+1065,Gujarat,Vedganj,Tier-2,1822974,1911827,178.9,21.8
+1090,Maharashtra,Shivpally,Tier-2,1006295,1072439,66.5,40.5
+1237,West Bengal,Ramur,Tier-3,1244854,1374947,60.5,44.7
+1144,Kerala,Lakpur,Tier-2,918731,1029455,72.6,32.9
+1008,uttar pradesh ,Surpally,Tier-2,878078,988567,69.4,44.3
+1196,Bihar,Vedabad,Tier-3,1117984,1180129,64.6,46.3
+1104,Karnataka,Ganur,Tier-2,1042385,1118990,66.2,39.9
+1146,Kerala,Shivgarh,Tier-2,588645,662500,87.6,41.1
+1107,Karnataka,Bhaabad,Tier-2,1011967,1085581,85.4,36.1
+1222,West Bengal,Devkot,Tier-2,838005,906034,184.9,15.5
+1078,Gujarat,Mahur,Tier-3,1260737,1379606,57.3,40.0
+1004,Uttar Pradesh,Krikot,Tier-2,1009868,1083487,82.1,53.4
+1124,Tamil Nadu,Ramora,Tier-2,1323240,1481117,182.0,43.2
+1168,Punjab,Devnagar,Tier-2,1415916,1601529,66.7,43.2
+1202,Odisha,Bhapally,Tier-2,1855095,2142688,89.6,40.4
+1076,Gujarat,Lakpur,Tier-3,914131,992094,71.4,49.4
+1214,Odisha,Harur,Tier-3,1605578,1787977,70.3,71.5
+1128,Tamil Nadu,Manwada,Tier-2,1570186,1764325,80.8,26.6
+1022,Madhya Pradesh,Kripur,Tier-2,911974,1041600,81.4,51.3
+1235,West Bengal,Lakabad,Tier-3,1028513,1231078,77.2,43.6
+1129,Tamil Nadu,Narganj,Tier-2,1910081,2120323,87.5,59.7
+1125,Tamil Nadu,Lakpally,Tier-2,1470277,1775363,83.6,65.6
+1210,Odisha,Bhaur,Tier-2,1246133,1527063,87.5,51.5
+1159,Kerala,Lakabad,Tier-3,879612,876036,89.6,33.7
+1016,Uttar Pradesh,Mahabad,Tier-3,800833,884697,71.8,15.1
+1231,W. Bengal,Vedabad,Tier-3,1270919,1448548,62.3,62.9
+1053,Rajasthan,Shivpally,Tier-3,1120686,1103729,80.9,26.9
+1093,Maharashtra,Laknagar,Tier-3,2867822,3087534,78.5,35.9
+1198,Bihar,Narpally,Tier-3,1044833,1089687,88.6,48.8
+1109,Karnataka,Satpur,Tier-2,758373,844395,68.9,39.2
+1009,Uttar Pradesh,Ramabad,Tier-2,3237224,3483081,79.7,25.5
+1151,Kerala,Narur,Tier-3,1353804,1406665,84.2,26.6
+1038,Madhya Pradesh,Surganj,Tier-3,936541,1105373,73.9,40.4
+1032,Madhya Pradesh,Surora,Tier-3,1468402,1607091,69.1,39.4
+1036,Madhya Pradesh,Devgarh,Tier-3,1009444,1100741,71.2,44.5
+1117,Karnataka,Vedkot,Tier-3,840933,894940,63.7,15.3
